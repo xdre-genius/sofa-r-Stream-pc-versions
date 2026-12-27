@@ -1,4 +1,4 @@
 {
-  "version": "0.1.0-beta08",
-  "notes": "Images ajoutées ×3 et ×4, textes du jeu protégés, garder ce moment (Ctrl+E), enregistrer (Ctrl+R), réglages par jeu, test du retard, beaucoup moins de retard sans V-Sync."
+  "version": "0.1.0-beta09",
+  "notes": "Jouer d'un PC à l'autre ou sur la télé (Direct), bouton flottant, raccourcis à la manette (Create + touche), Ctrl+E et Ctrl+R avec la carte de capture."
 }
