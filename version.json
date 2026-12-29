@@ -1,4 +1,4 @@
 {
-  "version": "0.1.0-beta12",
-  "notes": "Images ajoutées qui tiennent en 4K, qualité et couleurs combinables, 12 genres de jeu, 7 agrandissements par IA."
+  "version": "0.1.0-beta13",
+  "notes": "IA « Auto » : garde la plus belle image que votre carte graphique tient. Nouvelle IA « Fidèle léger »."
 }
