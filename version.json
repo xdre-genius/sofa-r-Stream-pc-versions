@@ -1,4 +1,4 @@
 {
-  "version": "0.1.0-beta13",
-  "notes": "IA « Auto » : garde la plus belle image que votre carte graphique tient. Nouvelle IA « Fidèle léger »."
+  "version": "0.1.0-beta15",
+  "notes": "Portable à deux cartes : choix de la carte graphique, contre la fenêtre blanche. RTX Video (NVIDIA) parmi les IA d'agrandissement."
 }
