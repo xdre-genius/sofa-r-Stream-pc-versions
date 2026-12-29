@@ -1,4 +1,4 @@
 {
-  "version": "0.1.0-beta15",
-  "notes": "Portable à deux cartes : choix de la carte graphique, contre la fenêtre blanche. RTX Video (NVIDIA) parmi les IA d'agrandissement."
+  "version": "0.1.0-beta16",
+  "notes": "Portable à deux cartes : choix de la carte graphique, contre la fenêtre blanche. RTX Video (NVIDIA). Le bouton de mise à jour ouvre la page de téléchargement."
 }
