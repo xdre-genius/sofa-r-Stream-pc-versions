@@ -1,4 +1,4 @@
 {
-  "version": "0.1.0-beta17",
-  "notes": "Direct : association sécurisée pour les casques Android, images plus larges que la 4K. Jeu reconnu à l'image, mesures avec Ctrl+N, taille de l'interface. Un arrêt brutal laisse maintenant une trace."
+  "version": "0.1.0-beta18",
+  "notes": "Direct : lancer une partie et réveiller la console depuis le casque. Associer sans code les appareils de votre compte Tailscale (case décochée au départ)."
 }
