@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta22",
-  "notes": "Direct plus fluide : les images prêtes ne sont plus jetées pendant la compression. Le diagnostic note le format vidéo utilisé.",
+  "version": "0.1.0-beta23",
+  "notes": "La mise à jour ne bloque plus quand l'application reste ouverte. Direct : bouton pour revenir aux ports habituels, et message si Sunshine ou Apollo tourne sur le même PC.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta22-windows-x64-installer.exe",
-      "size": 109402445,
-      "sha256": "1f630a906579e9e7f9747a65d2812f4b5b4ba7dec104dce719713604ca57dc49"
+      "name": "sofarStream-desktop-0.1.0-beta23-windows-x64-installer.exe",
+      "size": 109415381,
+      "sha256": "6b89051033d18b958806b1136938031c6c6e8ff07cec74cc3beea275e05b83b5"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta22-linux-x86_64.AppImage",
-      "size": 129935864,
-      "sha256": "ca5af95d7adabb2faa2f2ec6ed625df3822d10ae7caa53d4989f04d83a125f9c"
+      "name": "sofarStream-desktop-0.1.0-beta23-linux-x86_64.AppImage",
+      "size": 129939960,
+      "sha256": "55f3e7f53a6dce9d52e7271387a42a5d0fd669d83868cad48af08270a8458fa8"
     }
   }
 }
