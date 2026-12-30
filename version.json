@@ -1,4 +1,4 @@
 {
-  "version": "0.1.0-beta18",
-  "notes": "Direct : lancer une partie et réveiller la console depuis le casque. Associer sans code les appareils de votre compte Tailscale (case décochée au départ)."
+  "version": "0.1.0-beta19",
+  "notes": "Direct : le casque reçoit la même image améliorée que le PC. Mesures dans le journal pour trouver où les images se perdent."
 }
