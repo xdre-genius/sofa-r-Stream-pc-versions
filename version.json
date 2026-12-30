@@ -1,4 +1,4 @@
 {
-  "version": "0.1.0-beta19",
-  "notes": "Direct : le casque reçoit la même image améliorée que le PC. Mesures dans le journal pour trouver où les images se perdent."
+  "version": "0.1.0-beta20",
+  "notes": "Direct : couleurs corrigées dans le casque, et image du PC réglable depuis le casque (avec une APK à jour)."
 }
