@@ -1,4 +1,16 @@
 {
-  "version": "0.1.0-beta20",
-  "notes": "Direct : couleurs corrigées dans le casque, et image du PC réglable depuis le casque (avec une APK à jour)."
+  "version": "0.1.0-beta21",
+  "notes": "Mise à jour depuis l'application, à partir de la version suivante. Celle-ci s'installe encore à la main.",
+  "files": {
+    "windows": {
+      "name": "sofarStream-desktop-0.1.0-beta21-windows-x64-installer.exe",
+      "size": 109403010,
+      "sha256": "19184547b967c16df80bc6f190979a0c79ef3a393a9cd394f7a254178d31f12d"
+    },
+    "linux": {
+      "name": "sofarStream-desktop-0.1.0-beta21-linux-x86_64.AppImage",
+      "size": 129931768,
+      "sha256": "85aaf6eb89db81e816751db27b48f160f5d82841f57cc62cb8a088da2eddd708"
+    }
+  }
 }
