@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta21",
-  "notes": "Mise à jour depuis l'application, à partir de la version suivante. Celle-ci s'installe encore à la main.",
+  "version": "0.1.0-beta22",
+  "notes": "Direct plus fluide : les images prêtes ne sont plus jetées pendant la compression. Le diagnostic note le format vidéo utilisé.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta21-windows-x64-installer.exe",
-      "size": 109403010,
-      "sha256": "19184547b967c16df80bc6f190979a0c79ef3a393a9cd394f7a254178d31f12d"
+      "name": "sofarStream-desktop-0.1.0-beta22-windows-x64-installer.exe",
+      "size": 109402445,
+      "sha256": "1f630a906579e9e7f9747a65d2812f4b5b4ba7dec104dce719713604ca57dc49"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta21-linux-x86_64.AppImage",
-      "size": 129931768,
-      "sha256": "85aaf6eb89db81e816751db27b48f160f5d82841f57cc62cb8a088da2eddd708"
+      "name": "sofarStream-desktop-0.1.0-beta22-linux-x86_64.AppImage",
+      "size": 129935864,
+      "sha256": "ca5af95d7adabb2faa2f2ec6ed625df3822d10ae7caa53d4989f04d83a125f9c"
     }
   }
 }
