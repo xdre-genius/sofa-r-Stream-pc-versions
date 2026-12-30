@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta23",
-  "notes": "La mise à jour ne bloque plus quand l'application reste ouverte. Direct : bouton pour revenir aux ports habituels, et message si Sunshine ou Apollo tourne sur le même PC.",
+  "version": "0.1.0-beta24",
+  "notes": "Plus d'arrêt par accident : Create + flèche droite demande une confirmation. Une manette immobile du casque ne prend plus la place de la vraie. Journal plus complet.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta23-windows-x64-installer.exe",
-      "size": 109415381,
-      "sha256": "6b89051033d18b958806b1136938031c6c6e8ff07cec74cc3beea275e05b83b5"
+      "name": "sofarStream-desktop-0.1.0-beta24-windows-x64-installer.exe",
+      "size": 109420350,
+      "sha256": "7ee6a0e94c162bd28d721f9dc8078a23a27efdad95def06f9a22a01fb355e7c4"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta23-linux-x86_64.AppImage",
-      "size": 129939960,
-      "sha256": "55f3e7f53a6dce9d52e7271387a42a5d0fd669d83868cad48af08270a8458fa8"
+      "name": "sofarStream-desktop-0.1.0-beta24-linux-x86_64.AppImage",
+      "size": 129944056,
+      "sha256": "dfc5b07652941eeda6a6ed4ecd21313cd5f8aee7a7e24a5dc334a9aa793f75c2"
     }
   }
 }
