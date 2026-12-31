@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta25",
-  "notes": "Direct : HEVC allégé sur les cartes NVIDIA, surtout utile en 4K. À mesurer sur RTX 5090.",
+  "version": "0.1.0-beta26",
+  "notes": "Fenêtre du jeu toujours opaque (elle pouvait être invisible sous Windows). Réglages lisibles pendant un jeu. Journal plus précis.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta25-windows-x64-installer.exe",
-      "size": 109415886,
-      "sha256": "bfeba4a4efa4899a93a95f82b4fca0a8296ad7342b8ef26a17942127bafcf477"
+      "name": "sofarStream-desktop-0.1.0-beta26-windows-x64-installer.exe",
+      "size": 109416920,
+      "sha256": "ac54a6b0f48876e6dd6601dd2f8026042cf95b0058fe1f964d77ad0d884bd9ea"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta25-linux-x86_64.AppImage",
+      "name": "sofarStream-desktop-0.1.0-beta26-linux-x86_64.AppImage",
       "size": 129944056,
-      "sha256": "74224fb58d7339dcfb4468027ef566da658640bf817a813674e418ad2d6ab320"
+      "sha256": "071431823476c323e03a5ee64f609ec87d4dd46828908dbd9f36e03f2d558d36"
     }
   }
 }
