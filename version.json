@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta24",
-  "notes": "Plus d'arrêt par accident : Create + flèche droite demande une confirmation. Une manette immobile du casque ne prend plus la place de la vraie. Journal plus complet.",
+  "version": "0.1.0-beta25",
+  "notes": "Direct : HEVC allégé sur les cartes NVIDIA, surtout utile en 4K. À mesurer sur RTX 5090.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta24-windows-x64-installer.exe",
-      "size": 109420350,
-      "sha256": "7ee6a0e94c162bd28d721f9dc8078a23a27efdad95def06f9a22a01fb355e7c4"
+      "name": "sofarStream-desktop-0.1.0-beta25-windows-x64-installer.exe",
+      "size": 109415886,
+      "sha256": "bfeba4a4efa4899a93a95f82b4fca0a8296ad7342b8ef26a17942127bafcf477"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta24-linux-x86_64.AppImage",
+      "name": "sofarStream-desktop-0.1.0-beta25-linux-x86_64.AppImage",
       "size": 129944056,
-      "sha256": "dfc5b07652941eeda6a6ed4ecd21313cd5f8aee7a7e24a5dc334a9aa793f75c2"
+      "sha256": "74224fb58d7339dcfb4468027ef566da658640bf817a813674e418ad2d6ab320"
     }
   }
 }
