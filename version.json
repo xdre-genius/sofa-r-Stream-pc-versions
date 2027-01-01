@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta29",
-  "notes": "Images ajoutées « Légère », bien moins lourdes pour la carte. Bouton pour trouver les meilleurs réglages. Sous-titres traduits pendant le jeu (Ctrl+X).",
+  "version": "0.1.0-beta30",
+  "notes": "Habillages : Néon, Toxique, Braise, Or, Glace, ou selon le genre du jeu (Réglages > Général).",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta29-windows-x64-installer.exe",
-      "size": 109784051,
-      "sha256": "d7f3c8ef1958451e5fd2fe03fed9bbb6b5c6ae5cf4abf173a8f535de734aa625"
+      "name": "sofarStream-desktop-0.1.0-beta30-windows-x64-installer.exe",
+      "size": 109795466,
+      "sha256": "02bc4e9082bee5f57c9385645aa4106dc9e431b3e487f079ccffa27e68354bb6"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta29-linux-x86_64.AppImage",
+      "name": "sofarStream-desktop-0.1.0-beta30-linux-x86_64.AppImage",
       "size": 130513400,
-      "sha256": "0ebe49cd1275269766451db15844600359e24f528c82456fda449d8cc53e1aff"
+      "sha256": "0b108b8c29b444214c48ba9f29459c23da8e5abf9fadd3f46e4353f43d80fc40"
     }
   }
 }
