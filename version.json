@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta27",
-  "notes": "Direct : le PC dit au casque quel jeu tourne (avec la prochaine APK).",
+  "version": "0.1.0-beta28",
+  "notes": "Direct : tout le débit est utilisé (image plus nette en 4K). Le PC peut donner l'aide IA au casque associé. Message clair quand Direct est refusé.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta27-windows-x64-installer.exe",
-      "size": 109423795,
-      "sha256": "60e317631bbc9c27b17c4344b368f06e8865c3ab82722f6f98a635ae2d2c8ffb"
+      "name": "sofarStream-desktop-0.1.0-beta28-windows-x64-installer.exe",
+      "size": 109427834,
+      "sha256": "6b026a82a2f9d5f008cd5241efa0f49755317372c8587421cd415415db9ffa84"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta27-linux-x86_64.AppImage",
-      "size": 129944056,
-      "sha256": "349a86ac089fdbe10aef064dd0354990d4155b7e31db126d7f62b29f1c865e43"
+      "name": "sofarStream-desktop-0.1.0-beta28-linux-x86_64.AppImage",
+      "size": 129952248,
+      "sha256": "fe4c7c0e89e241669cab6b68ea3b34f0af30f190c1841637e2cdc2af970d06f0"
     }
   }
 }
