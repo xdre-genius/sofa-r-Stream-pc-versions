@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta31",
-  "notes": "Aide IA réglable sans partie ; clip demandé depuis un appareil ; cadence réelle dite à l'appareil.",
+  "version": "0.1.0-beta32",
+  "notes": "Message clair quand la lecture à distance est éteinte sur la PS5. Direct : un appareil coché peut recevoir les consoles associées à ce PC.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta31-windows-x64-installer.exe",
-      "size": 109802251,
-      "sha256": "3cf9fac73f0f985e25ecf73bc417ebe6e8373c2c90f62a501013e21568c40b64"
+      "name": "sofarStream-desktop-0.1.0-beta32-windows-x64-installer.exe",
+      "size": 109805543,
+      "sha256": "76ccf2248c1363502c8d8e1a9977cec70fbe056d74df2449356788dc7ec01a61"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta31-linux-x86_64.AppImage",
-      "size": 130533880,
-      "sha256": "7b417ff082d62cbdad60b608400c086c50074c36811b3b6428ea0d23dff57faf"
+      "name": "sofarStream-desktop-0.1.0-beta32-linux-x86_64.AppImage",
+      "size": 130537976,
+      "sha256": "58d72b66660f07f941a107bb99b68b3e6ccb2cd8a3d887c47266e7e691d481fe"
     }
   }
 }
