@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta28",
-  "notes": "Direct : tout le débit est utilisé (image plus nette en 4K). Le PC peut donner l'aide IA au casque associé. Message clair quand Direct est refusé.",
+  "version": "0.1.0-beta29",
+  "notes": "Images ajoutées « Légère », bien moins lourdes pour la carte. Bouton pour trouver les meilleurs réglages. Sous-titres traduits pendant le jeu (Ctrl+X).",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta28-windows-x64-installer.exe",
-      "size": 109427834,
-      "sha256": "6b026a82a2f9d5f008cd5241efa0f49755317372c8587421cd415415db9ffa84"
+      "name": "sofarStream-desktop-0.1.0-beta29-windows-x64-installer.exe",
+      "size": 109784051,
+      "sha256": "d7f3c8ef1958451e5fd2fe03fed9bbb6b5c6ae5cf4abf173a8f535de734aa625"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta28-linux-x86_64.AppImage",
-      "size": 129952248,
-      "sha256": "fe4c7c0e89e241669cab6b68ea3b34f0af30f190c1841637e2cdc2af970d06f0"
+      "name": "sofarStream-desktop-0.1.0-beta29-linux-x86_64.AppImage",
+      "size": 130513400,
+      "sha256": "0ebe49cd1275269766451db15844600359e24f528c82456fda449d8cc53e1aff"
     }
   }
 }
