@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta30",
-  "notes": "Habillages : Néon, Toxique, Braise, Or, Glace, ou selon le genre du jeu (Réglages > Général).",
+  "version": "0.1.0-beta31",
+  "notes": "Aide IA réglable sans partie ; clip demandé depuis un appareil ; cadence réelle dite à l'appareil.",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta30-windows-x64-installer.exe",
-      "size": 109795466,
-      "sha256": "02bc4e9082bee5f57c9385645aa4106dc9e431b3e487f079ccffa27e68354bb6"
+      "name": "sofarStream-desktop-0.1.0-beta31-windows-x64-installer.exe",
+      "size": 109802251,
+      "sha256": "3cf9fac73f0f985e25ecf73bc417ebe6e8373c2c90f62a501013e21568c40b64"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta30-linux-x86_64.AppImage",
-      "size": 130513400,
-      "sha256": "0b108b8c29b444214c48ba9f29459c23da8e5abf9fadd3f46e4353f43d80fc40"
+      "name": "sofarStream-desktop-0.1.0-beta31-linux-x86_64.AppImage",
+      "size": 130533880,
+      "sha256": "7b417ff082d62cbdad60b608400c086c50074c36811b3b6428ea0d23dff57faf"
     }
   }
 }
