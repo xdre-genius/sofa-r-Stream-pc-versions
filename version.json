@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta26",
-  "notes": "Fenêtre du jeu toujours opaque (elle pouvait être invisible sous Windows). Réglages lisibles pendant un jeu. Journal plus précis.",
+  "version": "0.1.0-beta27",
+  "notes": "Direct : le PC dit au casque quel jeu tourne (avec la prochaine APK).",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta26-windows-x64-installer.exe",
-      "size": 109416920,
-      "sha256": "ac54a6b0f48876e6dd6601dd2f8026042cf95b0058fe1f964d77ad0d884bd9ea"
+      "name": "sofarStream-desktop-0.1.0-beta27-windows-x64-installer.exe",
+      "size": 109423795,
+      "sha256": "60e317631bbc9c27b17c4344b368f06e8865c3ab82722f6f98a635ae2d2c8ffb"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta26-linux-x86_64.AppImage",
+      "name": "sofarStream-desktop-0.1.0-beta27-linux-x86_64.AppImage",
       "size": 129944056,
-      "sha256": "071431823476c323e03a5ee64f609ec87d4dd46828908dbd9f36e03f2d558d36"
+      "sha256": "349a86ac089fdbe10aef064dd0354990d4155b7e31db126d7f62b29f1c865e43"
     }
   }
 }
