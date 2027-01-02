@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta33",
-  "notes": "Association d'une console plus claire. Direct : 120 images/s avec une carte de capture, AV1, gâchettes et réglages automatiques (avec une application Android récente).",
+  "version": "0.1.0-beta34",
+  "notes": "Direct : débit constant, même image que sur le PC et câble USB-C vers le casque (avec une application Android récente).",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta33-windows-x64-installer.exe",
-      "size": 109851959,
-      "sha256": "b23d19d6700d66e778d45f12b2d00410eb2b985e4445deee80ca089525842d0e"
+      "name": "sofarStream-desktop-0.1.0-beta34-windows-x64-installer.exe",
+      "size": 109858871,
+      "sha256": "a953e1c0880d889862f08e9703784de7769b940e306da5e694e4e510e348cd29"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta33-linux-x86_64.AppImage",
-      "size": 130587128,
-      "sha256": "1133029bd15d04124f7b881376fe3576e67e237e6789f308366b5fc4abea44d2"
+      "name": "sofarStream-desktop-0.1.0-beta34-linux-x86_64.AppImage",
+      "size": 130615800,
+      "sha256": "35e68b05b224d3a2c1545f0acda0ed530560cf74fb76c057863764a2318afae8"
     }
   }
 }
