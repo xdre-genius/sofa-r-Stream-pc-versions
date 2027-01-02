@@ -1,16 +1,16 @@
 {
-  "version": "0.1.0-beta32",
-  "notes": "Message clair quand la lecture à distance est éteinte sur la PS5. Direct : un appareil coché peut recevoir les consoles associées à ce PC.",
+  "version": "0.1.0-beta33",
+  "notes": "Association d'une console plus claire. Direct : 120 images/s avec une carte de capture, AV1, gâchettes et réglages automatiques (avec une application Android récente).",
   "files": {
     "windows": {
-      "name": "sofarStream-desktop-0.1.0-beta32-windows-x64-installer.exe",
-      "size": 109805543,
-      "sha256": "76ccf2248c1363502c8d8e1a9977cec70fbe056d74df2449356788dc7ec01a61"
+      "name": "sofarStream-desktop-0.1.0-beta33-windows-x64-installer.exe",
+      "size": 109851959,
+      "sha256": "b23d19d6700d66e778d45f12b2d00410eb2b985e4445deee80ca089525842d0e"
     },
     "linux": {
-      "name": "sofarStream-desktop-0.1.0-beta32-linux-x86_64.AppImage",
-      "size": 130537976,
-      "sha256": "58d72b66660f07f941a107bb99b68b3e6ccb2cd8a3d887c47266e7e691d481fe"
+      "name": "sofarStream-desktop-0.1.0-beta33-linux-x86_64.AppImage",
+      "size": 130587128,
+      "sha256": "1133029bd15d04124f7b881376fe3576e67e237e6789f308366b5fc4abea44d2"
     }
   }
 }
